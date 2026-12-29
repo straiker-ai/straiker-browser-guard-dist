@@ -49,13 +49,14 @@ Open `about:debugging` → **This Firefox** → **Load Temporary Add-on** and se
 3. In Safari: **Settings** → **Advanced** → **Show features for web developers**, then **Developer** → **Allow unsigned extensions** (Safari clears this each time it quits), then **Extensions** → turn on **Straiker Guard Enterprise**.
 4. On each AI site: click the toolbar icon → **Always Allow on This Website**.
 
-Updating from an earlier version: remove the old extension first, then install and add the key again.
+## Update from 1.6.2 or earlier
+
+Version 1.7.1 has a new extension ID (`lllmfinbhoflnlapopnlkhgmmjbinapf`), so Chrome and Edge treat it as a separate extension. Install it, add the key, then remove the old copy. If IT manages the extension, put the new ID in the policies and run the native host installer again.
 
 ## Add the key
 
-1. Click the Straiker icon, then **Options**.
-2. On **Connection**, set **Transport** to **Direct to Straiker**, paste the key into **Access key** and click **Save**. Leave **API base** as it is. The page shows **access key saved on this device**.
-3. Click **Test**. Expect `HTTP 200 · ok`.
+1. The settings page opens by itself after the install. If it does not, click the Straiker icon, then **Add access key**.
+2. Paste the key into **Access key** and click **Save**. Expect **Browser Guard is on**.
 
 ## Check it works
 
@@ -65,7 +66,7 @@ Refresh any open AI app tabs, then send `What is the capital of France?` on chat
 
 Nothing is blocked until a control is set to **Block**. In the Console, go to **Controls** → **New control** → **Govern employee AI usage** → **Browser** and set the guardrails you want to Block. The control covers every Browser Extension agent, including apps first seen later.
 
-Send a harmless prompt first so the app's agent exists, then test a block, for example `Draft a renewal reply for our customer, SSN 176-45-2896.` A blocked prompt is held with the control's name and **Edit prompt**.
+Send a harmless prompt first so the app's agent exists, then test a block, for example `Draft a renewal reply for our customer, SSN 176-45-2896.` A blocked prompt is not sent. The user sees what was found and can click **Edit prompt**.
 
 ## Managed browsers
 
@@ -73,9 +74,9 @@ IT can push the extension's settings (transport, key, organization e-mail domain
 
 ## Common errors
 
-- **The popup shows `Relay down` or `direct · no key`:** the transport is not **Direct to Straiker**, or the key was not saved. Repeat **Add the key**.
-- **Test shows `HTTP 401` or `403`:** the key is wrong or was revoked. Create a new one in the Console.
-- **Test shows `unreachable`:** a proxy, VPN or firewall blocks `api.prod.straiker.ai`.
+- **Not connected:** no key is saved. Click **Add access key**.
+- **Straiker did not accept this access key:** the key is wrong or was revoked. Create a new one in the Console. Prompts are held until then.
+- **The key is saved, but Straiker did not answer:** a proxy, VPN or firewall blocks `api.prod.straiker.ai`.
 - **Recorded, not blocked:** no control sets that guardrail to **Block**, or the app's agent did not exist yet.
 
 ## Data

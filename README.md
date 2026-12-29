@@ -78,4 +78,12 @@ IT can push the extension's settings (transport, key, organization e-mail domain
 - **Test shows `unreachable`:** a proxy, VPN or firewall blocks `api.prod.straiker.ai`.
 - **Recorded, not blocked:** no control sets that guardrail to **Block**, or the app's agent did not exist yet.
 
+## Data
+
+Browser Guard sends prompts, attached text files, AI replies, the signed-in account and the page address on supported AI apps to your organization's Straiker tenant, with browser and device details. Straiker does not sell this data or use it for ads.
+
+Browser Guard's use of the data it receives complies with the [Chrome Web Store User Data Policy](https://developer.chrome.com/docs/webstore/program-policies/limited-use), including the Limited Use requirements.
+
+[Data Processing Addendum](https://www.straiker.ai/legal/dpa) · [Terms of service](https://www.straiker.ai/legal/terms-of-service)
+
 Documentation: [docs.straiker.ai](https://docs.straiker.ai/discover/browser-extension). For anything else, contact your Straiker team.

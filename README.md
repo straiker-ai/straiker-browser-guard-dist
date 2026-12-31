@@ -2,13 +2,13 @@
 
 A browser extension that sends prompts, replies and text-file uploads on ChatGPT, Claude, Gemini, Microsoft 365 Copilot, Perplexity and other AI apps to your [Straiker](https://straiker.ai) tenant before they leave the browser. Each app shows up in **Defend** as its own agent, such as **ChatGPT Browser**. Your Straiker controls decide what is blocked.
 
-**Preview.** Browser Guard is not generally available yet. Install it on the browsers of the people testing it.
+**[Get it from the Chrome Web Store](https://chromewebstore.google.com/detail/straiker-browser-guard/lllmfinbhoflnlapopnlkhgmmjbinapf)**
 
 **The source lives in a private repository.** This repository publishes the release files.
 
 ## Download
 
-Get the files from the [latest release](https://github.com/straiker-ai/straiker-browser-guard-dist/releases/latest).
+Chrome users don't need a file: install from the [Chrome Web Store](https://chromewebstore.google.com/detail/straiker-browser-guard/lllmfinbhoflnlapopnlkhgmmjbinapf). For the other browsers, get the files from the [latest release](https://github.com/straiker-ai/straiker-browser-guard-dist/releases/latest).
 
 | File | For |
 |---|---|
@@ -32,10 +32,17 @@ sha256sum -c --ignore-missing SHA256SUMS        # Linux
 
 ## Install
 
-### Chrome and Edge
+### Chrome
+
+1. Open [Straiker Browser Guard](https://chromewebstore.google.com/detail/straiker-browser-guard/lllmfinbhoflnlapopnlkhgmmjbinapf) in the Chrome Web Store and click **Add to Chrome**. Chrome keeps it up to date.
+2. Pin the Straiker icon.
+
+If you loaded an earlier copy from the zip, remove it first, then add the key again.
+
+### Edge
 
 1. Unzip `straiker-browser-guard-chrome-edge-firefox.zip` (on Windows, to a short folder such as `C:\BG`). Keep the folder: the browser loads the extension from it.
-2. Open `chrome://extensions` (Edge: `edge://extensions`), turn on **Developer mode**, click **Load unpacked** and select the `extension` folder.
+2. Open `edge://extensions`, turn on **Developer mode**, click **Load unpacked** and select the `extension` folder.
 3. Pin the Straiker icon.
 
 ### Firefox
@@ -51,7 +58,7 @@ Open `about:debugging` → **This Firefox** → **Load Temporary Add-on** and se
 
 ## Update from 1.6.2 or earlier
 
-Version 1.7.1 has a new extension ID (`lllmfinbhoflnlapopnlkhgmmjbinapf`), so Chrome and Edge treat it as a separate extension. Install it, add the key, then remove the old copy. If IT manages the extension, put the new ID in the policies and run the native host installer again.
+Since version 1.7.1 the extension has a new ID (`lllmfinbhoflnlapopnlkhgmmjbinapf`), so Chrome and Edge treat it as a separate extension. Install it, add the key, then remove the old copy. If IT manages the extension, put the new ID in the policies and run the native host installer again.
 
 ## Add the key
 
